@@ -1,0 +1,31 @@
+{
+  "name": "mclr-backend",
+  "version": "0.1.0",
+  "description": "The backend API for Minecraft: Legacy Reborn",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gatoware-6310/MCLR-Backend.git"
+  },
+  "author": "The Legacy Reborn team",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Gatoware-6310/MCLR-Backend/issues"
+  },
+  "homepage": "https://github.com/Gatoware-6310/MCLR-Backend#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.14"
+  }
+}
