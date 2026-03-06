@@ -31,6 +31,9 @@ coverage
 # Bower dependency directory (https://bower.io/)
 bower_components
 
+# For the client script
+.venv
+
 # node-waf configuration
 .lock-wscript
 
