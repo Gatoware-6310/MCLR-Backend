@@ -1,5 +1,6 @@
 require('dotenv').config();
 const express = require('express');
+const cors = require('cors');
 const { Pool } = require('pg');
 const bcrypt = require('bcryptjs');
 const multer = require('multer');
@@ -21,6 +22,7 @@ const { changeUserSkin } = require('./lib/skin-service');
 ensureSkinsDirectory();
 
 const app = express();
+app.use(cors());
 app.use(express.json());
 
 const upload = multer({
